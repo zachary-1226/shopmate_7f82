@@ -1,0 +1,14 @@
+[project]
+name = "shopmate_7f82"
+version = "1.0.0"
+description = "本地业务服务系统"
+authors = [
+    { name = "Zachary" }
+]
+dependencies = [
+    "Django>=3.2.3",
+]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
